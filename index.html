@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bucket Storage</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <h1>Bucket Storage</h1>
+  <button id="newB" class="pri wide">Buat bucket</button>
+  <nav id="list"></nav>
+  <p id="total"></p>
+  <button id="out" class="wide">Keluar</button>
+</aside>
+<main>
+  <header>
+    <h2 id="title"></h2>
+    <div class="bar">
+      <input id="q" placeholder="Cari nama..." aria-label="Cari nama file">
+      <button id="newF">Folder baru</button>
+      <button id="up" class="pri">Unggah file</button>
+      <button id="delB" class="dng">Hapus bucket</button>
+    </div>
+  </header>
+  <div id="drop"></div>
+  <div id="view"></div>
+  <input type="file" id="file" multiple hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg">
+</main>
+<div id="login"><form id="lf"><h1>Bucket Storage</h1><p>Masukkan password untuk masuk.</p><input id="pw" type="password" placeholder="Password" autocomplete="current-password" aria-label="Password"><button class="pri wide">Masuk</button><p id="err" role="alert"></p></form></div>
+<script src="app.js"></script>
+</body>
+</html>
